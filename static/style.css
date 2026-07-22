@@ -1,0 +1,87 @@
+body {
+    font-family: "Poppins", sans-serif;
+    background: #f3f7ff;
+    margin: 0;
+    padding: 0;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 28px;
+    color: #333;
+}
+
+.container {
+    width: 400px;
+    margin: auto;
+    margin-top: 30px;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.15);
+}
+
+label {
+    font-weight: 600;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: #007bff;
+}
+
+button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background: #0057ff;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #003fcc;
+}
+
+a {
+    text-decoration: none;
+    color: #0057ff;
+    font-weight: 600;
+}
+
+.link-box {
+    text-align: center;
+    margin-top: 25px;
+}
+
+/* For Blocks Page */
+.block {
+    width: 80%;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-left: 5px solid #0057ff;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.1);
+}
+
+.title {
+    font-size: 20px;
+    color: #0057ff;
+    font-weight: 700;
+}

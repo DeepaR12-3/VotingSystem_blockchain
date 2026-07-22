@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blockchain Ledger</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h2>Blockchain Ledger</h2>
+
+{% for block in chain %}
+<div class="block">
+    <div class="title">Block {{ block.index }}</div>
+    <p><b>Timestamp:</b> {{ block.timestamp }}</p>
+    <p><b>Data:</b> {{ block.data }}</p>
+    <p><b>Previous Hash:</b> {{ block.previous_hash }}</p>
+    <p><b>Hash:</b> {{ block.hash }}</p>
+</div>
+{% endfor %}
+
+<div class="link-box">
+    <a href="/">⬅ Back to Voting</a>
+</div>
+
+</body>
+</html>

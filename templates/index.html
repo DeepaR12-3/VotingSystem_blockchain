@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>E-Commerce Blockchain Voting</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h2>E-Commerce Blockchain Voting</h2>
+
+<div class="container">
+    <form action="/vote" method="POST">
+
+        <label>Voter ID</label><br>
+        <input type="text" name="voter_id" required><br>
+
+        <label>Product Name</label><br>
+        <input type="text" name="product_id" required><br>
+
+        <label>Vote (1–5)</label><br>
+        <select name="vote_value" required>
+            <option value="1">1 - Very Bad</option>
+            <option value="2">2 - Bad</option>
+            <option value="3">3 - Neutral</option>
+            <option value="4">4 - Good</option>
+            <option value="5">5 - Excellent</option>
+        </select><br>
+
+        <button type="submit">Submit Vote</button>
+    </form>
+
+    <div class="link-box">
+        <a href="/chain">🔗 View Blockchain Ledger</a>
+    </div>
+</div>
+
+</body>
+</html>
